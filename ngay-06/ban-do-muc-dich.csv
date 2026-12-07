@@ -1,10 +1,11 @@
-he_thong,muc_dich,co_so,giu_theo_luat,can_cu_giu
-app_dat_xe,,,,
-crm_cskh,,,,
-cong_cu_sms,,,,
-kho_phan_tich,,,,
-danh_sach_quang_cao,,,,
-he_thong_ke_toan,,,,
-ghi_am_tong_dai,,,,
-tap_huan_luyen_goi_y,,,,
-sao_luu,,,,
+he_thong,muc_dich,co_so,giu_theo_luat,can_cu_giu,ghi_chu
+app_dat_xe,DICH_VU,THOA_THUAN,khong,,Nơi lưu cờ đồng ý tiếp thị: khi khách rút phải cập nhật cờ ở đây trước
+crm_cskh,CSKH;TIEP_THI,THOA_THUAN;DONG_Y,khong,,Cơ sở ghi theo thứ tự mục đích; là nguồn danh sách nhận SMS
+cong_cu_sms,TIEP_THI,DONG_Y,khong,,Bên xử lý: CaseCo phải gửi lệnh ngừng
+kho_phan_tich,PHAN_TICH;TIEP_THI;HUAN_LUYEN,DONG_Y;DONG_Y;DONG_Y,khong,,"Ba mục đích, ba lần đồng ý riêng; nguồn của tệp quảng cáo và tập huấn luyện. Chưa thấy bằng chứng đồng ý cho phân tích và huấn luyện: hỏi Pháp chế"
+danh_sach_quang_cao,TIEP_THI,DONG_Y,khong,,Bên thứ ba ở nước ngoài; email băm vẫn là dữ liệu cá nhân
+he_thong_ke_toan,KE_TOAN,LUAT_KHAC,co,Luật Kế toán 88/2015/QH13 Điều 41; Nghị định 174/2016/NĐ-CP Điều 13 (chứng từ ghi sổ: tối thiểu 10 năm),"Chỉ giữ phần trên chứng từ, không dùng cho mục đích khác"
+ghi_am_tong_dai,CSKH,THOA_THUAN,khong,,Giữ để giải quyết khiếu nại; hết khiếu nại thì xóa
+tap_huan_luyen_goi_y,HUAN_LUYEN,DONG_Y,khong,,"Ảnh chụp mỗi quý từ kho_phan_tich: phải lọc cả ở nguồn, nếu không quý sau dữ liệu quay lại"
+sao_luu,SAO_LUU,THOA_THUAN,khong,,Phục vụ khôi phục dịch vụ; đặt ở Singapore. Yêu cầu xóa: xóa khi bản sao hết vòng đời và chặn khôi phục lại
+file_excel_doi_tac,KHAC,KHONG_CO,khong,,Chỉ lineage cho thấy: file Excel gửi đối tác bảo hiểm tháng 9/2026. Không có cơ sở; yêu cầu đối tác xóa và xác nhận bằng văn bản

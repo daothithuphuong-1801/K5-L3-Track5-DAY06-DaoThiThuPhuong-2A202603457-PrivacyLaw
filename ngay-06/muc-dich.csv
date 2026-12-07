@@ -1,2 +1,9 @@
 ma,muc_dich,co_so,truong_can,can_cu,ghi_chu
-P1,Chống cho mượn tài khoản tài xế,,,,
+P1,Chống cho mượn tài khoản tài xế,THOA_THUAN,anh_khuon_mat;anh_cccd;vector_khuon_mat;ket_qua_khop;thoi_diem_quet,"Luật 91/2025, Điều 19.1.d; Điều 31.4 (bảo mật sinh trắc)",Không dùng đồng ý vì từ chối là mất cuốc. Điều kiện: thỏa thuận với tài xế ghi rõ việc xác thực và có cách thay thế; anh_cccd chỉ dùng lần đăng ký đầu
+P2,Chấm điểm an toàn khi đang thực hiện chuyến để nhắc nhở và đào tạo,THOA_THUAN,toa_do_gps;toc_do;gia_toc;diem_an_toan,"Luật 91/2025, Điều 19.1.d; đối chiếu Điều 31.3.a",Chỉ từ lúc nhận chuyến tới lúc trả khách. Điều 31.3.a hạn chế theo dõi định vị: chờ Pháp chế xác nhận trước khi chạy
+P3,Đặt mức ưu tiên xếp chuyến theo điểm an toàn,THOA_THUAN,diem_an_toan;muc_uu_tien,"Luật 91/2025, Điều 19.1.d; Điều 30.1","Cơ sở chỉ có khi phụ lục thỏa thuận nêu công thức, ảnh hưởng và quyền khiếu nại. Chưa có phụ lục thì chưa bật"
+P4,Xét thưởng tháng theo điểm an toàn,KHONG_CO,diem_an_toan,"Luật 91/2025, Điều 3 (đúng mục đích); Điều 19.1.d chưa đáp ứng",Không có trong thỏa thuận ban đầu. Dừng tới khi bổ sung thỏa thuận
+P5,Kỷ luật tài xế theo điểm an toàn,KHONG_CO,diem_an_toan,"Luật 91/2025, Điều 3 (đúng mục đích); Điều 19.1.d chưa đáp ứng","Mục đích giấu ở phần B mục 5, không có trong thỏa thuận ban đầu. Dừng; thu hồi quyền xem điểm của bộ phận Thưởng và kỷ luật"
+P6,FaceCheck dùng ảnh tài xế để cải thiện mô hình của họ,KHONG_CO,anh_khuon_mat;anh_cccd,"Luật 91/2025, Điều 3 (đúng mục đích); không thuộc Điều 19.1","Mục đích giấu trong điều khoản nhà cung cấp, phục vụ FaceCheck chứ không phục vụ tài xế. Từ chối"
+P7,Theo dõi vị trí khi app mở nhưng không chở khách,KHONG_CO,toa_do_gps,"Luật 91/2025, Điều 31.3.a","Không cần cho điểm an toàn chuyến đi. Dừng ghi; vị trí tức thời để ghép cuốc thuộc luồng điều phối, ngoài phạm vi DPIA này"
+P8,Sao lưu để khôi phục hệ thống,THOA_THUAN,ket_qua_khop;thoi_diem_quet;diem_an_toan,"Luật 91/2025, Điều 19.1.d; Điều 20 (chuyển xuyên biên giới)","Đi kèm P1–P3; không cần ảnh, vector hay GPS thô trong bản sao ở nước ngoài"
